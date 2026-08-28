@@ -1,0 +1,10 @@
+{
+  "name": "Map V1",
+  "description": "Interactive map application with search, custom markers, routing, distance measurement, real-time Flightradar24 telemetry tracking, flight trajectory projection, and altitude/status alert notifications.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
